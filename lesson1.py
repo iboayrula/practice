@@ -104,8 +104,11 @@ def welcome(name, city):
 # TASK 6: Return "even" if the number is even, otherwise "odd".
 #   Hint: number % 2 gives the remainder after dividing by 2.
 #         If the remainder == 0, the number is even.
-def even_or_odd(number):
-    pass
+def lucky_or_unlucky(luckynumber):
+    if luckynumber % 7 == 0:
+        return "unlucky"
+    else:
+        return "lucky"
 
 
 # TASK 7: Describe the weather.
@@ -113,16 +116,24 @@ def even_or_odd(number):
 #   Return "nice" if celsius is 15 or more (but under 30)
 #   Return "cold" otherwise
 def describe_weather(celsius):
-    pass
+    if celsius >= 30:
+        return "hot"
+    elif celsius >=15:
+        return "nice"
+    else:
+        return "cold" 
 
 
 # TASK 8 (challenge): Can this person rent a car?
 #   They can if they are 21 or older AND have a licence.
 #   Return True or False.
 #   Example: can_rent_car(25, True) -> True,  can_rent_car(19, True) -> False
+ 
 def can_rent_car(age, has_licence):
-    pass
-
+    if age >= 21 and has_licence:
+        return True
+    else:
+        return False
 
 # =====================================================================
 #  CHECKS: don't edit below this line. Just run the file and read the output.
