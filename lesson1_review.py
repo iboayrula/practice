@@ -64,14 +64,22 @@ def ticket_price(age):
 #           "Good morning"    if hour is under 12
 #           "Good afternoon"  if hour is under 18
 #           "Good evening"    otherwise
-
-
+def greeting (hour):
+     if hour <12: 
+          return "Good morning"
+     if hour <18:
+          return "Good afternoon"
+     else:
+        return "Good evening"
 
 # TASK 7: Write a function called can_enter that takes age and has_ticket.
 #         Return True only if age is 16 or more AND has_ticket is True.
-
-
-
+def can_enter (age,has_ticket):
+    if age >=16 and has_ticket is True:
+        return True
+    else:
+        return False
+    
 # EXPLAIN IT (no code, write your answers as comments):
 #   Q1. What does "return" do in a function?
 #       A:
