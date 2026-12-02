@@ -33,21 +33,30 @@ def double(number):
 #         full_name("Ada", "Lovelace") -> "Ada Lovelace"
 
 def full_name (first,last):
-    print(full_name("Ada", "Lovelace"))
-print(full_name("Ibo", "Ayrula"))
+    return f"{first} {last}"
 
-print(full_name("Ada", "Lovelace"))
-print(full_name("Ibo", "Ayrula"))
 
 # TASK 4: Write a function called is_adult that takes age and returns
 #         True if age is 18 or more, otherwise False.
-
+def is_adult (age):
+    if age >= 18:
+        return True
+    else:
+        return False
 
 
 # TASK 5: Write a function called ticket_price that takes age and returns:
 #           5   if age is under 12
 #           7   if age is 65 or more
 #           10  for everyone else
+def ticket_price(age):
+        if age <12:
+            return (5)
+        
+        if age >=65:
+                return  (7)
+        else:
+            return (10)
 
 
 
