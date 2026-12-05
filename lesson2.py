@@ -118,14 +118,15 @@ def count_adults(ages):
 
 # TASK 6: Make a dictionary called me with three keys:
 #   "name" (your name), "city" (your city) and "job" (your job).
-me = ___
+#me = 
+me= {"name":"Ibo" , "city": "Silistra" , "job":"PM"}
 
 
 # TASK 7: Return a sentence about a person dictionary.
 #   describe({"name": "Ada", "city": "London", "job": "mathematician"})
 #   -> "Ada from London works as a mathematician."
 def describe(person):
-    return f"{person['name']} from ___ works as a ___."
+    return f"{person['name']} from {person['city']} works as a {person['job']}."
 
 
 # TASK 8 (challenge): Real AI-style data!
@@ -144,7 +145,10 @@ def describe(person):
 #      reply["candidates"][0]      -> the first item: a dictionary
 #      ...and then which key?
 def get_answer(reply):
+    return reply ["candidates"] [0] ["text"]
     pass
+   
+
 
 
 # =====================================================================
